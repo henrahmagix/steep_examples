@@ -75,4 +75,5 @@ lib/steep_examples/inline_private_static_definitions.rb:36:13: [warning] Method 
 │ Diagnostic ID: Ruby::UndeclaredMethodDefinition
 │
 └     def self.my_private_static_method_inline_rbs_comment(string)
+               ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 =end

@@ -74,4 +74,5 @@ lib/steep_examples/inline_private_definitions.rb:34:8: [warning] Method `::Steep
 │ Diagnostic ID: Ruby::UndeclaredMethodDefinition
 │
 └     def my_private_method_inline_rbs_comment(string)
+          ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 =end
