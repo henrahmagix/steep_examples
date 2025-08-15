@@ -2,7 +2,10 @@
 # frozen_string_literal: true
 
 require "bundler/setup"
-require "steep_examples"
+require "steep"
+lib_files = Dir.glob(File.expand_path("../lib/**/*.rb", __dir__))
+lib_files.each { |file| require_relative(file) }
+raise NotImplementedError, "SteepExamples not loaded correctly: from lib files #{lib_files}" unless defined?(::SteepExamples)
 
 # You can add fixtures and/or initialization code here to make experimenting
 # with your gem easier. You can also use a different console, if you like.
