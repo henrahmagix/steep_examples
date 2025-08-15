@@ -1,0 +1,5 @@
+module SteepExamples
+  class InlinePrivateDefinitions
+    def my_public_entrypoint: (String) -> Array[String]
+  end
+end
