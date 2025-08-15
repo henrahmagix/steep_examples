@@ -3,4 +3,7 @@
 require "steep/rake_task"
 Steep::RakeTask.new
 
-task default: %i[steep:check steep:stats]
+require "rspec/core/rake_task"
+RSpec::Core::RakeTask.new(:spec)
+
+task default: %i[spec steep:check steep:stats]
