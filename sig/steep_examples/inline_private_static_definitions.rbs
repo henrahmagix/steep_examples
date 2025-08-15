@@ -1,0 +1,5 @@
+module SteepExamples
+  class InlinePrivateStaticDefinitions
+    def self.my_public_static_entrypoint: (String) -> Array[String]
+  end
+end

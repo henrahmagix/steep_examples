@@ -46,10 +46,6 @@ end
 
 # Here is the output I get locally with `bundle exec steep check`:
 =begin
-# Type checking files:
-
-..F.
-
 lib/steep_examples/inline_private_definitions.rb:20:8: [error] Type `::SteepExamples::InlinePrivateDefinitions` does not have method `my_private_method_inline_colon_comment`
 │ Diagnostic ID: Ruby::NoMethod
 │
